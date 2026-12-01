@@ -1,0 +1,81 @@
+{
+  "id": "05_emma_vacancy_brief",
+  "title": "Dental practice hiring a nurse",
+  "kind": "vacancy_brief",
+  "call_date": "2026-12-01",
+  "facts": [
+    {
+      "id": "title",
+      "text": "Addressed formally as Dr Shah",
+      "patterns": [
+        "Dr Shah"
+      ],
+      "critical": false
+    },
+    {
+      "id": "registered",
+      "text": "GDC registered",
+      "patterns": [
+        "GDC"
+      ],
+      "critical": true
+    },
+    {
+      "id": "pattern",
+      "text": "Mon to Thu, four days",
+      "patterns": [
+        "Monday to Thursday"
+      ],
+      "critical": true
+    },
+    {
+      "id": "leaver",
+      "text": "Current nurse leaves 8 January",
+      "patterns": [
+        "8 January"
+      ],
+      "critical": true
+    },
+    {
+      "id": "pay",
+      "text": "13.50 to 14.50 an hour",
+      "patterns": [
+        "13\\.50 to 14\\.50"
+      ],
+      "critical": true
+    },
+    {
+      "id": "bonus",
+      "text": "Radiography certificate a plus",
+      "patterns": [
+        "radiography"
+      ],
+      "critical": false
+    },
+    {
+      "id": "cvs",
+      "text": "CVs by Monday 7 December",
+      "patterns": [
+        "Monday 7 December"
+      ],
+      "critical": true
+    },
+    {
+      "id": "fee",
+      "text": "15% fee",
+      "patterns": [
+        "15%"
+      ],
+      "critical": true
+    },
+    {
+      "id": "noshows",
+      "text": "Two no-shows from Indeed",
+      "patterns": [
+        "(2 no.?shows|no.?show)"
+      ],
+      "critical": false
+    }
+  ],
+  "forbid": []
+}

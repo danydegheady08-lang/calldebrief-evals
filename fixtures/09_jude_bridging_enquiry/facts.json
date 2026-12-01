@@ -1,0 +1,89 @@
+{
+  "id": "09_jude_bridging_enquiry",
+  "title": "Bridging loan enquiry (auction)",
+  "kind": "bridging_enquiry",
+  "call_date": "2026-12-01",
+  "facts": [
+    {
+      "id": "auction",
+      "text": "Auction 15 December",
+      "patterns": [
+        "15 December"
+      ],
+      "critical": true
+    },
+    {
+      "id": "guide",
+      "text": "Guide price 340k",
+      "patterns": [
+        "340000"
+      ],
+      "critical": true
+    },
+    {
+      "id": "completion",
+      "text": "28-day completion",
+      "patterns": [
+        "28 day"
+      ],
+      "critical": true
+    },
+    {
+      "id": "plan",
+      "text": "Convert to four flats",
+      "patterns": [
+        "4 flats"
+      ],
+      "critical": false
+    },
+    {
+      "id": "term",
+      "text": "12 to 15 month term",
+      "patterns": [
+        "12 to 15 month"
+      ],
+      "critical": true
+    },
+    {
+      "id": "equity",
+      "text": "30% own funds",
+      "patterns": [
+        "30%"
+      ],
+      "critical": true
+    },
+    {
+      "id": "solicitor",
+      "text": "No solicitor instructed yet",
+      "patterns": [
+        "solicitor"
+      ],
+      "critical": true
+    },
+    {
+      "id": "pd",
+      "text": "Permitted development unconfirmed",
+      "patterns": [
+        "permitted development"
+      ],
+      "critical": true
+    },
+    {
+      "id": "works",
+      "text": "Schedule of works needed",
+      "patterns": [
+        "schedule of works"
+      ],
+      "critical": false
+    },
+    {
+      "id": "dip",
+      "text": "Decision in principle before auction",
+      "patterns": [
+        "decision in principle"
+      ],
+      "critical": true
+    }
+  ],
+  "forbid": []
+}

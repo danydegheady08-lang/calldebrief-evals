@@ -1,0 +1,81 @@
+{
+  "id": "01_sander_candidate_intake",
+  "title": "Candidate intake call (recruitment)",
+  "kind": "candidate_intake",
+  "call_date": "2026-12-01",
+  "facts": [
+    {
+      "id": "name",
+      "text": "Candidate's first name",
+      "patterns": [
+        "\\bLotte\\b"
+      ],
+      "critical": false
+    },
+    {
+      "id": "work_pattern",
+      "text": "Field or hybrid only",
+      "patterns": [
+        "field or hybrid"
+      ],
+      "critical": false
+    },
+    {
+      "id": "commute",
+      "text": "Max 45 minutes commute",
+      "patterns": [
+        "45 minutes"
+      ],
+      "critical": true
+    },
+    {
+      "id": "min_base",
+      "text": "Minimum base 4,000",
+      "patterns": [
+        "\\b4000\\b"
+      ],
+      "critical": true
+    },
+    {
+      "id": "notice",
+      "text": "Notice one month",
+      "patterns": [
+        "(one|1) month"
+      ],
+      "critical": false
+    },
+    {
+      "id": "away",
+      "text": "Away 21 to 28 December",
+      "patterns": [
+        "21 to 28 December"
+      ],
+      "critical": true
+    },
+    {
+      "id": "consent_cap",
+      "text": "Profile to at most three clients",
+      "patterns": [
+        "(up to 3|\\b3 (of our )?clients)"
+      ],
+      "critical": true
+    },
+    {
+      "id": "exclude_fintrix",
+      "text": "Fintrix is excluded",
+      "patterns": [
+        "(not|never|except|excluding|exclude)\\b[^.]{0,50}Fintrix"
+      ],
+      "critical": true
+    },
+    {
+      "id": "deadline",
+      "text": "Roles sent by Thursday 3 December",
+      "patterns": [
+        "Thursday 3 December"
+      ],
+      "critical": true
+    }
+  ],
+  "forbid": []
+}

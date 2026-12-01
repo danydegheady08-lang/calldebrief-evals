@@ -1,0 +1,97 @@
+{
+  "id": "04_maggie_funding_round",
+  "title": "Founder planning a funding round",
+  "kind": "funding_round",
+  "call_date": "2026-12-01",
+  "facts": [
+    {
+      "id": "name",
+      "text": "Founder's first name",
+      "patterns": [
+        "\\bTom\\b"
+      ],
+      "critical": false
+    },
+    {
+      "id": "raise",
+      "text": "Raise about 1.5m",
+      "patterns": [
+        "1\\.5 million"
+      ],
+      "critical": true
+    },
+    {
+      "id": "timing",
+      "text": "Investor conversations from February",
+      "patterns": [
+        "February"
+      ],
+      "critical": true
+    },
+    {
+      "id": "burn",
+      "text": "Burn about 85k a month",
+      "patterns": [
+        "85000"
+      ],
+      "critical": true
+    },
+    {
+      "id": "runway",
+      "text": "Runway seven months",
+      "patterns": [
+        "7 months"
+      ],
+      "critical": true
+    },
+    {
+      "id": "accounts",
+      "text": "Management accounts by mid-January",
+      "patterns": [
+        "mid january"
+      ],
+      "critical": true
+    },
+    {
+      "id": "forecast",
+      "text": "18-month forecast",
+      "patterns": [
+        "18 month forecast"
+      ],
+      "critical": false
+    },
+    {
+      "id": "safe",
+      "text": "Two angel SAFEs",
+      "patterns": [
+        "SAFE"
+      ],
+      "critical": false
+    },
+    {
+      "id": "rd",
+      "text": "R&D claim 40k to 60k, to be verified",
+      "patterns": [
+        "40000 to 60000"
+      ],
+      "critical": true
+    },
+    {
+      "id": "our_action",
+      "text": "Quote by Friday 4 December",
+      "patterns": [
+        "Friday 4 December"
+      ],
+      "critical": true
+    },
+    {
+      "id": "client_action",
+      "text": "Bank access requested",
+      "patterns": [
+        "bank access"
+      ],
+      "critical": false
+    }
+  ],
+  "forbid": []
+}

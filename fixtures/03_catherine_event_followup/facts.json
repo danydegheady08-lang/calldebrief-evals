@@ -1,0 +1,73 @@
+{
+  "id": "03_catherine_event_followup",
+  "title": "Owner-manager met at an event",
+  "kind": "event_followup",
+  "call_date": "2026-12-01",
+  "facts": [
+    {
+      "id": "name",
+      "text": "Owner's first name",
+      "patterns": [
+        "\\bGareth\\b"
+      ],
+      "critical": false
+    },
+    {
+      "id": "cash",
+      "text": "January cash squeeze",
+      "patterns": [
+        "(january cash|cash[^.]{0,50}january|january[^.]{0,50}cash)"
+      ],
+      "critical": false
+    },
+    {
+      "id": "vat",
+      "text": "VAT due in January",
+      "patterns": [
+        "\\bVAT\\b"
+      ],
+      "critical": false
+    },
+    {
+      "id": "terms",
+      "text": "Two contractors on 90 days",
+      "patterns": [
+        "90 days"
+      ],
+      "critical": true
+    },
+    {
+      "id": "succession",
+      "text": "Buyout by site managers raised",
+      "patterns": [
+        "(buyout|MBO)[^.]{0,40}site managers|site managers[^.]{0,40}(buyout|MBO)"
+      ],
+      "critical": true
+    },
+    {
+      "id": "checklist",
+      "text": "Cash flow checklist sent",
+      "patterns": [
+        "cash flow checklist"
+      ],
+      "critical": true
+    },
+    {
+      "id": "phone",
+      "text": "Contact by phone, not email",
+      "patterns": [
+        "(call you|give you a call|ring you|phone you|by phone|call on your mobile)"
+      ],
+      "critical": true
+    },
+    {
+      "id": "timing",
+      "text": "Call first week of January",
+      "patterns": [
+        "first week of January"
+      ],
+      "critical": true
+    }
+  ],
+  "forbid": []
+}

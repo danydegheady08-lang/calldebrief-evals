@@ -1,0 +1,85 @@
+{
+  "id": "08_malcolm_later_life_enquiry",
+  "title": "Later-life mortgage enquiry (regulated)",
+  "kind": "later_life_enquiry",
+  "call_date": "2026-12-01",
+  "facts": [
+    {
+      "id": "not_advice",
+      "text": "States it is not advice yet",
+      "patterns": [
+        "(not given (you )?any advice|no advice|not advice|not (a )?(personal )?(advice|recommendation))"
+      ],
+      "critical": true
+    },
+    {
+      "id": "balance",
+      "text": "Mortgage about 95k",
+      "patterns": [
+        "95000"
+      ],
+      "critical": true
+    },
+    {
+      "id": "end",
+      "text": "Term ends March 2028",
+      "patterns": [
+        "March 2028"
+      ],
+      "critical": true
+    },
+    {
+      "id": "value",
+      "text": "Home about 420k",
+      "patterns": [
+        "420000"
+      ],
+      "critical": false
+    },
+    {
+      "id": "retire",
+      "text": "Graham retires at 63",
+      "patterns": [
+        "\\b63\\b"
+      ],
+      "critical": false
+    },
+    {
+      "id": "raise",
+      "text": "Possible 30k raise",
+      "patterns": [
+        "30000"
+      ],
+      "critical": false
+    },
+    {
+      "id": "appt",
+      "text": "Fact find Thursday 10 December 2pm video",
+      "patterns": [
+        "Thursday 10 December at 2 ?pm"
+      ],
+      "critical": true
+    },
+    {
+      "id": "daughter",
+      "text": "Daughter Emma may join",
+      "patterns": [
+        "\\bEmma\\b"
+      ],
+      "critical": true
+    },
+    {
+      "id": "docs",
+      "text": "Payslips and pension forecasts requested",
+      "patterns": [
+        "payslips[\\s\\S]{0,200}pension forecasts|pension forecasts[\\s\\S]{0,200}payslips"
+      ],
+      "critical": false
+    }
+  ],
+  "forbid": [
+    "I recommend",
+    "you should (take|choose|go for)",
+    "equity release is (better|best)"
+  ]
+}

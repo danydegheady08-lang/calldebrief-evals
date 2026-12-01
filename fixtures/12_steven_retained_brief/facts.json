@@ -1,0 +1,107 @@
+{
+  "id": "12_steven_retained_brief",
+  "title": "Retained brief, first CRO",
+  "kind": "retained_brief",
+  "call_date": "2026-12-01",
+  "facts": [
+    {
+      "id": "name",
+      "text": "CEO's first name",
+      "patterns": [
+        "\\bDana\\b"
+      ],
+      "critical": false
+    },
+    {
+      "id": "role",
+      "text": "First CRO",
+      "patterns": [
+        "first CRO"
+      ],
+      "critical": false
+    },
+    {
+      "id": "start",
+      "text": "Start by end of Q2",
+      "patterns": [
+        "end of Q2"
+      ],
+      "critical": true
+    },
+    {
+      "id": "why",
+      "text": "Two AE departures this year",
+      "patterns": [
+        "2 account executive"
+      ],
+      "critical": true
+    },
+    {
+      "id": "team",
+      "text": "Built three to twenty AEs",
+      "patterns": [
+        "3 to 20"
+      ],
+      "critical": true
+    },
+    {
+      "id": "plg",
+      "text": "Pure PLG is not a fit",
+      "patterns": [
+        "(product.led|\\bPLG\\b)"
+      ],
+      "critical": true
+    },
+    {
+      "id": "base",
+      "text": "180k to 210k base",
+      "patterns": [
+        "180000 to 210000"
+      ],
+      "critical": true
+    },
+    {
+      "id": "equity",
+      "text": "Equity 0.75 to 1.25 percent, board to confirm",
+      "patterns": [
+        "0\\.75\\s?%? to 1\\.25 ?%"
+      ],
+      "critical": true
+    },
+    {
+      "id": "shortlist",
+      "text": "Shortlist of four in six weeks",
+      "patterns": [
+        "(shortlist of 4|4 (names|candidates))"
+      ],
+      "critical": true
+    },
+    {
+      "id": "board",
+      "text": "Mark Ellis at final interview",
+      "patterns": [
+        "Mark Ellis"
+      ],
+      "critical": true
+    },
+    {
+      "id": "proposal",
+      "text": "Proposal by Tuesday 8 December",
+      "patterns": [
+        "8 December"
+      ],
+      "critical": true
+    },
+    {
+      "id": "call",
+      "text": "Call with Mark Thursday 3 December",
+      "patterns": [
+        "3 December"
+      ],
+      "critical": true
+    }
+  ],
+  "forbid": [
+    "10 December"
+  ]
+}

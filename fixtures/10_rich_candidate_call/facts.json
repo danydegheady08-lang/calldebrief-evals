@@ -1,0 +1,75 @@
+{
+  "id": "10_rich_candidate_call",
+  "title": "Candidate call (new homes sales)",
+  "kind": "candidate_call",
+  "call_date": "2026-12-01",
+  "facts": [
+    {
+      "id": "name",
+      "text": "Candidate's first name",
+      "patterns": [
+        "\\bPriya\\b"
+      ],
+      "critical": false
+    },
+    {
+      "id": "min_basic",
+      "text": "Minimum basic 30,000",
+      "patterns": [
+        "30000"
+      ],
+      "critical": true
+    },
+    {
+      "id": "notice",
+      "text": "Notice four weeks",
+      "patterns": [
+        "4 weeks"
+      ],
+      "critical": false
+    },
+    {
+      "id": "exclude_devs",
+      "text": "Berkeley and Linden excluded",
+      "patterns": [
+        "(not|never|exclude|excluding|except|avoid)\\b[^.]{0,60}Berkeley"
+      ],
+      "critical": true
+    },
+    {
+      "id": "cap",
+      "text": "At most three developers",
+      "patterns": [
+        "(up to 3|3) developers"
+      ],
+      "critical": true
+    },
+    {
+      "id": "feedback",
+      "text": "Feedback within five working days",
+      "patterns": [
+        "5 working days"
+      ],
+      "critical": true
+    },
+    {
+      "id": "oakfield",
+      "text": "Oakfield role to be sent",
+      "patterns": [
+        "Oakfield"
+      ],
+      "critical": true
+    },
+    {
+      "id": "deadline",
+      "text": "Roles sent by Wednesday 2 December",
+      "patterns": [
+        "(Wednesday )?2 December"
+      ],
+      "critical": true
+    }
+  ],
+  "forbid": [
+    "9 December"
+  ]
+}

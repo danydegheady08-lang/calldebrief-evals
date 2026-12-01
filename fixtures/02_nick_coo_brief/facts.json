@@ -1,0 +1,89 @@
+{
+  "id": "02_nick_coo_brief",
+  "title": "Retained brief, first COO",
+  "kind": "coo_brief",
+  "call_date": "2026-12-01",
+  "facts": [
+    {
+      "id": "name",
+      "text": "CEO's first name",
+      "patterns": [
+        "\\bAmira\\b"
+      ],
+      "critical": false
+    },
+    {
+      "id": "role",
+      "text": "First COO",
+      "patterns": [
+        "first COO"
+      ],
+      "critical": false
+    },
+    {
+      "id": "deadline",
+      "text": "Appointment by end of Q1",
+      "patterns": [
+        "end of Q1"
+      ],
+      "critical": true
+    },
+    {
+      "id": "scale",
+      "text": "Scaled 50 to 200 people",
+      "patterns": [
+        "(50 to 200|around 50)"
+      ],
+      "critical": false
+    },
+    {
+      "id": "regulated",
+      "text": "Regulated sector",
+      "patterns": [
+        "regulated"
+      ],
+      "critical": false
+    },
+    {
+      "id": "exclude_consultants",
+      "text": "Former consultants excluded",
+      "patterns": [
+        "(former|ex)[ -]?consultant"
+      ],
+      "critical": true
+    },
+    {
+      "id": "package",
+      "text": "150k to 170k base",
+      "patterns": [
+        "150000 to 170000"
+      ],
+      "critical": true
+    },
+    {
+      "id": "shortlist",
+      "text": "Shortlist of four or five, not ten",
+      "patterns": [
+        "(4 or 5|4 to 5)"
+      ],
+      "critical": true
+    },
+    {
+      "id": "chair",
+      "text": "Chair (Paul) meets final candidates",
+      "patterns": [
+        "\\bPaul\\b"
+      ],
+      "critical": false
+    },
+    {
+      "id": "next_step",
+      "text": "Proposal by Friday 4 December",
+      "patterns": [
+        "Friday 4 December"
+      ],
+      "critical": true
+    }
+  ],
+  "forbid": []
+}

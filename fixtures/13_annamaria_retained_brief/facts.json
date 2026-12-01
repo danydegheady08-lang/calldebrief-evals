@@ -1,0 +1,98 @@
+{
+  "id": "13_annamaria_retained_brief",
+  "title": "Retained brief, rail contractor",
+  "kind": "retained_brief",
+  "call_date": "2026-12-01",
+  "facts": [
+    {
+      "id": "name",
+      "text": "MD's first name",
+      "patterns": [
+        "\\bCallum\\b"
+      ],
+      "critical": false
+    },
+    {
+      "id": "role",
+      "text": "Head of Bids and Commercial",
+      "patterns": [
+        "Head of Bids and Commercial"
+      ],
+      "critical": false
+    },
+    {
+      "id": "leaving",
+      "text": "Current head leaves end of February",
+      "patterns": [
+        "end of February"
+      ],
+      "critical": true
+    },
+    {
+      "id": "nr",
+      "text": "Network Rail frameworks",
+      "patterns": [
+        "Network Rail"
+      ],
+      "critical": true
+    },
+    {
+      "id": "package",
+      "text": "85k to 100k plus bonus and car allowance",
+      "patterns": [
+        "85000 to 100000"
+      ],
+      "critical": true
+    },
+    {
+      "id": "location",
+      "text": "Derby three days a week",
+      "patterns": [
+        "Derby[^.]{0,40}3 days"
+      ],
+      "critical": true
+    },
+    {
+      "id": "shortlist",
+      "text": "Shortlist of three",
+      "patterns": [
+        "(shortlist of 3|3 (candidates|names))"
+      ],
+      "critical": true
+    },
+    {
+      "id": "timeline",
+      "text": "Offer within six weeks of starting",
+      "patterns": [
+        "6 weeks"
+      ],
+      "critical": true
+    },
+    {
+      "id": "rail_concern",
+      "text": "Concern agencies do not understand rail",
+      "patterns": [
+        "understand rail"
+      ],
+      "critical": true
+    },
+    {
+      "id": "proposal",
+      "text": "Proposal by Friday 4 December",
+      "patterns": [
+        "4 December"
+      ],
+      "critical": true
+    },
+    {
+      "id": "intro",
+      "text": "Call with Jo Lindqvist Monday 7 December",
+      "patterns": [
+        "Jo Lindqvist[^.]{0,60}7 December",
+        "7 December[^.]{0,40}Jo Lindqvist"
+      ],
+      "critical": true
+    }
+  ],
+  "forbid": []
+}

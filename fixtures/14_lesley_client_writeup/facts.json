@@ -1,0 +1,74 @@
+{
+  "id": "14_lesley_client_writeup",
+  "title": "Recruiter screen written up for the hiring manager",
+  "kind": "client_writeup",
+  "call_date": "2026-12-01",
+  "facts": [
+    {
+      "id": "candidate",
+      "text": "Candidate named",
+      "patterns": [
+        "Marek Dvorak"
+      ],
+      "critical": false
+    },
+    {
+      "id": "recommend",
+      "text": "Recommendation: submit with one gap",
+      "patterns": [
+        "Submit, with (one|1) gap"
+      ],
+      "critical": false
+    },
+    {
+      "id": "gap",
+      "text": "No cold chain experience, about 30% of volume",
+      "patterns": [
+        "cold chain[\\s\\S]{0,120}30%"
+      ],
+      "critical": true
+    },
+    {
+      "id": "band",
+      "text": "Asks 85k to 90k inside the 80k to 92k band",
+      "patterns": [
+        "85000 to 90000"
+      ],
+      "critical": true
+    },
+    {
+      "id": "notice",
+      "text": "Two months notice",
+      "patterns": [
+        "2 months"
+      ],
+      "critical": true
+    },
+    {
+      "id": "reloc",
+      "text": "Willing to relocate to Breda",
+      "patterns": [
+        "Breda"
+      ],
+      "critical": false
+    },
+    {
+      "id": "why",
+      "text": "Current site closing mid 2027",
+      "patterns": [
+        "mid 2027"
+      ],
+      "critical": false
+    },
+    {
+      "id": "flag",
+      "text": "11-month stint flagged and unverified",
+      "patterns": [
+        "11 months[\\s\\S]{0,300}(not (yet )?(been )?(confirmed|verified)|unverified|check|reference|confirm)"
+      ],
+      "critical": true
+    }
+  ],
+  "forbid": [],
+  "task": "Write the candidate update for the client's hiring manager (not a message to the candidate), with a recommendation, then the CRM summary."
+}

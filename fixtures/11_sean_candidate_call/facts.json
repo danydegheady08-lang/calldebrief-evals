@@ -1,0 +1,97 @@
+{
+  "id": "11_sean_candidate_call",
+  "title": "Candidate call (data centre)",
+  "kind": "candidate_call",
+  "call_date": "2026-12-01",
+  "facts": [
+    {
+      "id": "name",
+      "text": "Candidate's first name",
+      "patterns": [
+        "\\bTomasz\\b"
+      ],
+      "critical": false
+    },
+    {
+      "id": "shift",
+      "text": "4 on 4 off",
+      "patterns": [
+        "4 on 4 off"
+      ],
+      "critical": true
+    },
+    {
+      "id": "commute",
+      "text": "50 minutes maximum",
+      "patterns": [
+        "50 min"
+      ],
+      "critical": true
+    },
+    {
+      "id": "pay",
+      "text": "70k or more",
+      "patterns": [
+        "70000"
+      ],
+      "critical": true
+    },
+    {
+      "id": "ap",
+      "text": "AP authorisation for HV switching",
+      "patterns": [
+        "(authori[sz]|\\bAP\\b)"
+      ],
+      "critical": true
+    },
+    {
+      "id": "sc",
+      "text": "No SC yet, willing to apply",
+      "patterns": [
+        "\\bSC\\b"
+      ],
+      "critical": true
+    },
+    {
+      "id": "notice",
+      "text": "Three months, buyout possible",
+      "patterns": [
+        "3 months"
+      ],
+      "critical": true
+    },
+    {
+      "id": "clients",
+      "text": "Only the two clients discussed",
+      "patterns": [
+        "2 clients"
+      ],
+      "critical": true
+    },
+    {
+      "id": "exclusion",
+      "text": "Competitor exclusion list to come from candidate",
+      "patterns": [
+        "competitors"
+      ],
+      "critical": true
+    },
+    {
+      "id": "oncall",
+      "text": "On-call details to be sent",
+      "patterns": [
+        "on.call"
+      ],
+      "critical": true
+    },
+    {
+      "id": "deadline",
+      "text": "Sent by Friday 4 December",
+      "patterns": [
+        "Friday 4 December"
+      ],
+      "critical": true
+    }
+  ],
+  "forbid": []
+}

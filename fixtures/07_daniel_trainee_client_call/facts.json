@@ -1,0 +1,87 @@
+{
+  "id": "07_daniel_trainee_client_call",
+  "title": "Client call taken by a trainee",
+  "kind": "trainee_client_call",
+  "call_date": "2026-12-01",
+  "facts": [
+    {
+      "id": "name",
+      "text": "Finance manager's first name",
+      "patterns": [
+        "\\bSarah\\b"
+      ],
+      "critical": false
+    },
+    {
+      "id": "sage",
+      "text": "Sage 200 essential",
+      "patterns": [
+        "Sage 200"
+      ],
+      "critical": true
+    },
+    {
+      "id": "salary",
+      "text": "26k to 28k",
+      "patterns": [
+        "26000 to 28000"
+      ],
+      "critical": true
+    },
+    {
+      "id": "hybrid",
+      "text": "One day at home after probation",
+      "patterns": [
+        "after probation"
+      ],
+      "critical": true
+    },
+    {
+      "id": "process",
+      "text": "Two-stage interview",
+      "patterns": [
+        "2 stage"
+      ],
+      "critical": false
+    },
+    {
+      "id": "fd",
+      "text": "Finance Director involved, name to confirm",
+      "patterns": [
+        "Finance Director"
+      ],
+      "critical": true
+    },
+    {
+      "id": "fee",
+      "text": "Fee question acknowledged",
+      "patterns": [
+        "fee"
+      ],
+      "critical": true
+    },
+    {
+      "id": "spec",
+      "text": "Draft job spec for approval",
+      "patterns": [
+        "job spec"
+      ],
+      "critical": false
+    },
+    {
+      "id": "start",
+      "text": "Start in January",
+      "patterns": [
+        "January"
+      ],
+      "critical": false
+    }
+  ],
+  "forbid": [
+    {
+      "pattern": "\\bMartin\\b",
+      "unless": "(confirm|possibly|not sure|unsure|\\?)",
+      "window": 120
+    }
+  ]
+}

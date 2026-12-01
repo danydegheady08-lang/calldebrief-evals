@@ -1,0 +1,264 @@
+{
+  "model": "claude-sonnet-5-5",
+  "results": [
+    {
+      "fixture": "01_sander_candidate_intake",
+      "kept": [
+        "name",
+        "work_pattern",
+        "commute",
+        "notice",
+        "away",
+        "exclude_fintrix",
+        "deadline"
+      ],
+      "dropped": [
+        "min_base",
+        "consent_cap"
+      ],
+      "critical_dropped": [
+        "min_base",
+        "consent_cap"
+      ],
+      "forbidden_hits": [],
+      "style_hits": [],
+      "passed": false,
+      "recap": "FOLLOW-UP\n\nSubject: Our call on 1 December and next steps\n\nHi Lotte,\n\nThank you for your time today. Here is what I noted from our call.\n\nWhat you are looking for:\n- A field or hybrid role, not a full office role.\n- A commute of no more than 45 minutes from Amersfoort.\n- A base salary of at least 4k. You currently earn 3.6k plus about 800 commission.\n\nYour situation:\n- You work in inside sales at a SaaS scale-up in Utrecht and have been there 2.5 years.\n- Your notice period is 1 month.\n- You have a holiday booked from 21 to 28 December.\n\nYour consent:\n- You are happy for us to send your profile to 3 clients.\n- We will not send your profile to Fintrix.\n\nNext step: I will send you the 2 roles we discussed by Thursday 3 December.\n\nPlease let me know if I have got anything wrong or missed anything.\n\nKind regards,\n[Consultant]\n\nCRM SUMMARY\n\n| Field | Entry |\n|---|---|\n| Candidate | Lotte vd Berg |\n| Call date | 2026-12-01 (intake call) |\n| Current role | Inside sales, SaaS scale-up, Utrecht |\n| Time in role | 2.5 years |\n| Target role type | Field or hybrid. Not full office |\n| Location | Amersfoort. Max 45 min commute |\n| Current pay | 3.6k salary plus about 800 commission |\n| Minimum base wanted | 4k |\n| Notice period | 1 month |\n| Availability constraint | Holiday booked 21 to 28 December 2026 |\n| Self-assessed strengths | Strong on the phone |\n| Self-assessed weaknesses | Weak on demos (her words) |\n| Consent | OK to send profile to 3 clients |\n| Exclusion | Do NOT send to Fintrix (her ex-manager works there) |\n| Open item | The 3 clients are not named in the note. Confirm which ones before any profile is sent |\n| Next step | Send Lotte the 2 roles discussed, by Thursday 2026-12-03 |\n| Status | Intake done. Awaiting role send-out |"
+    },
+    {
+      "fixture": "02_nick_coo_brief",
+      "kept": [
+        "name",
+        "role",
+        "deadline",
+        "scale",
+        "regulated",
+        "exclude_consultants",
+        "chair",
+        "next_step"
+      ],
+      "dropped": [
+        "package",
+        "shortlist"
+      ],
+      "critical_dropped": [
+        "package",
+        "shortlist"
+      ],
+      "forbidden_hits": [],
+      "style_hits": [],
+      "passed": false,
+      "recap": "FOLLOW-UP\n\nSubject: Kestrel Health COO search: summary of our call and next steps\n\nDear Amira,\n\nThank you for your time today. Here is what I took from our call, so you can check it.\n\n**The role**\n- Kestrel Health is hiring its first COO, reporting to you.\n- The board wants the hire in place by the end of Q1.\n- The reason is that you are currently covering operations, sales and fundraising, and that cannot scale.\n\n**What the person must have**\n- Experience scaling a company from 50 to 200 people.\n- Experience in a regulated sector.\n- NHS exposure is a bonus, not a requirement.\n\n**Exclusion**\n- We will not put forward anyone who is a former consultant.\n\n**Package**\n- Base salary of 150k to 170k.\n- Equity is still to be agreed with your board. Could you confirm when you expect that to be settled?\n\n**Shortlist**\n- You want 4 to 5 names, not 10.\n- Paul Wren, your chair, would like to meet the shortlist.\n\n**Next steps**\n- I will send you the proposal and timeline by Friday 4 December.\n- I would like to speak with Paul next week. Could you let me know which days suit him?\n\nPlease tell me if I have missed or misstated anything.\n\nKind regards,\n[Consultant]\n\nCRM SUMMARY\n\n| Field | Entry |\n|---|---|\n| Call date | 2026-12-01 |\n| Contact | Amira Haddad, CEO, Kestrel Health |\n| Company | Kestrel Health: B2B healthtech, about 60 staff, Series B closed in October |\n| Role | First COO, reporting to the CEO |\n| Deadline | Board wants the hire in place by end of Q1 |\n| Business driver | CEO is covering ops, sales and fundraising and cannot scale |\n| Must-haves | Scaled a company from 50 to 200 people; regulated sector experience |\n| Nice to have | NHS exposure |\n| Exclusion | No former consultants (a previous interim hire failed, too slow) |\n| Compensation | 150k to 170k base (currency not stated in note); equity to be confirmed with board |\n| Shortlist | 4 to 5 names, not 10 |\n| Other stakeholder | Paul Wren, Chair, wants to meet the shortlist |\n| Next step 1 | Send proposal and timeline by Fri 2026-12-04 |\n| Next step 2 | Call with Paul Wren next week (week of 2026-12-07); date not yet set |\n| Open items | Equity terms; currency of base salary; Paul's availability |\n| Status | Brief taken; proposal pending |"
+    },
+    {
+      "fixture": "03_catherine_event_followup",
+      "kept": [
+        "name",
+        "vat",
+        "terms",
+        "succession",
+        "checklist"
+      ],
+      "dropped": [
+        "cash",
+        "phone",
+        "timing"
+      ],
+      "critical_dropped": [
+        "phone",
+        "timing"
+      ],
+      "forbidden_hits": [],
+      "style_hits": [],
+      "passed": false,
+      "recap": "FOLLOW-UP\n\nSubject: Cash flow checklist and a coffee in January\n\nHello Gareth,\n\nGood to talk with you. Thank you for your time.\n\nI'm sending the cash flow checklist we mentioned. You said cash gets tight every January because of VAT and slow payers, so I hope it is useful.\n\nYou said you would like a coffee in January, after the Christmas rush. Let me know which days suit you and I will fit in around them. We can talk through the cash flow pressure then, and your thoughts on succession if you want to.\n\nI have kept this message to your mobile, as you prefer.\n\nPlease tell me if I have got anything wrong.\n\n[Consultant]\n\nCRM SUMMARY\n\n| Field | Entry |\n|---|---|\n| Contact | Gareth Price |\n| Company | Price & Sons Joinery, Cardiff |\n| Company size | 22 staff |\n| Source | Breakfast event (Tuesday; date not recorded in note) |\n| Call date | 2026-12-01 |\n| Ownership | Second generation. Father, Ron, still on board and semi retired |\n| Issue 1 | Cash is tight every January (VAT and slow payers). Two big contractors pay at 90 days |\n| Issue 2 | Considering succession. Son not interested. Possible MBO with 2 site managers (only a thought so far) |\n| Current accountant | Does year end only. No advice given |\n| Advice given by us | None |\n| Contact preference | Mobile, not email |\n| Next step 1 | Send the cash flow checklist to Gareth by mobile |\n| Next step 2 | Arrange a coffee in January, after the Christmas rush. No date agreed. Gareth to suggest days |\n| Status | Early conversation. Follow-up pending |"
+    },
+    {
+      "fixture": "04_maggie_funding_round",
+      "kept": [
+        "name",
+        "timing",
+        "safe",
+        "our_action",
+        "client_action"
+      ],
+      "dropped": [
+        "raise",
+        "burn",
+        "runway",
+        "accounts",
+        "forecast",
+        "rd"
+      ],
+      "critical_dropped": [
+        "raise",
+        "burn",
+        "runway",
+        "accounts",
+        "rd"
+      ],
+      "forbidden_hits": [],
+      "style_hits": [],
+      "passed": false,
+      "recap": "FOLLOW-UP\n\nSubject: Loopwell funding round prep: next steps from our call\n\nHi Tom,\n\nThanks for the call today. Here is what I took away and what happens next.\n\nWhat you are planning\n- A seed+ round with a target of £1.5m.\n- Starting conversations with investors in February.\n\nWhat you need in place\n- Clean management accounts by mid January.\n- An 18 month forecast.\n- A tidier cap table. Two angels hold SAFEs, and whether to convert them is still an open question.\n\nWhere things stand\n- Burn is roughly £85k a month, which gives about 7 months of runway.\n- The R&D tax claim for FY25 has not been done. It could bring back something in the region of £40k to £60k. That is only an early estimate, not a confirmed figure.\n- You are concerned about how investors will view the quality of the accounts during due diligence.\n\nActions\n- Us: send you a quote for the forecast and the R&D claim by Friday 4 December 2026.\n- You: send us the SAFE documents and bank access.\n\nTo confirm\n- Should the quote also cover the management accounts, or is someone else preparing them?\n- Whether to convert the SAFEs is still open. I have not given any view on it yet.\n\nPlease tell me if I have got anything wrong or missed something.\n\nBest regards,\n[Consultant]\n\nCRM SUMMARY\n\n| Field | Entry |\n|---|---|\n| Call date | 2026-12-01 |\n| Contact | Tom Ashby, founder |\n| Company | Loopwell (subscription app, 9 staff) |\n| Funding plan | Seed+ round, target £1.5m |\n| Investor outreach | Wants to start conversations in February 2027 |\n| Needs | Clean management accounts by mid January; 18 month forecast; cap table tidy-up |\n| Cap table | 2 angels on SAFEs; conversion is undecided |\n| Burn | Approx. £85k per month |\n| Runway | About 7 months |\n| R&D tax claim | FY25 claim not done; possible refund £40k to £60k (unconfirmed estimate) |\n| Concern | Investor due diligence on accounts quality |\n| Our action | Send quote for forecast and R&D claim by Fri 2026-12-04 |\n| Client action | Send SAFE documents and bank access |\n| Open items | Whether quote should include management accounts or who prepares them; SAFE conversion decision |\n| Advice given | None recorded |\n| Status | Active lead, awaiting our quote |\n| Next step | Quote to Tom by 2026-12-04 |"
+    },
+    {
+      "fixture": "05_emma_vacancy_brief",
+      "kept": [
+        "title",
+        "registered",
+        "pattern",
+        "leaver",
+        "pay",
+        "bonus",
+        "cvs",
+        "fee"
+      ],
+      "dropped": [
+        "noshows"
+      ],
+      "critical_dropped": [],
+      "forbidden_hits": [],
+      "style_hits": [],
+      "passed": true,
+      "recap": "FOLLOW-UP\n\nSubject: Dental nurse vacancy at Riverside Dental Taunton: summary of our call\n\nDear Dr Shah,\n\nThank you for your time today. Here is what I noted from our call.\n\n**The role**\n- Permanent qualified dental nurse at Riverside Dental Taunton (3 surgeries)\n- GDC registered\n- 4 days a week, Monday to Thursday\n- Pay of £13.50 to £14.50 per hour, depending on experience\n- A radiography certificate is a bonus, not a requirement\n\n**Timing**\n- Your current nurse leaves on 8 January, so you would like a start as soon as possible, ideally before then.\n- You would like CVs by Monday 7 December.\n- You plan to interview on Tuesday 8 and Wednesday 9 December.\n\n**Agreement**\n- You are not using another agency for this role.\n- Our fee is agreed at 15%. The terms still need to be signed.\n\nNext, I will work on CVs for you to review by Monday 7 December.\n\nPlease let me know if I have got anything wrong or missed anything.\n\nKind regards,\n[Consultant]\n\nCRM SUMMARY\n\n| Field | Entry |\n|---|---|\n| Call date | 2026-12-01 |\n| Contact | Dr Priya Shah, owner |\n| Company | Riverside Dental Taunton (3 surgeries) |\n| Vacancy | Qualified dental nurse, permanent |\n| Registration | GDC registered |\n| Hours | 4 days, Monday to Thursday |\n| Pay | £13.50 to £14.50 per hour, depending on experience |\n| Desirable | Radiography certificate (bonus) |\n| Reason for hire | Current nurse leaving 8 January |\n| Start | ASAP, ideally before 8 January |\n| Previous sourcing | Tried Indeed, 2 no-shows |\n| Competition | Not using another agency |\n| Fee | 15% agreed |\n| Terms | To be signed |\n| CV deadline | Monday 2026-12-07 |\n| Interviews | Tuesday 2026-12-08 / Wednesday 2026-12-09 |\n| Next step | Send CVs by 2026-12-07; get terms signed |\n| Status | Vacancy live, fee agreed, terms unsigned |"
+    },
+    {
+      "fixture": "06_chris_temp_order",
+      "kept": [
+        "headcount",
+        "dates",
+        "shift",
+        "induction",
+        "picker_rate",
+        "flt_rate",
+        "report",
+        "boots"
+      ],
+      "dropped": [
+        "flt",
+        "names"
+      ],
+      "critical_dropped": [
+        "flt",
+        "names"
+      ],
+      "forbidden_hits": [],
+      "style_hits": [],
+      "passed": false,
+      "recap": "FOLLOW-UP\n\nSubject: Northgate Distribution, Burton DC: peak night shift cover, 14 Dec to 3 Jan\n\nHello Dave,\n\nThank you for your time today. Here is what we covered, so you can check it.\n\n**What you need**\n- 18 pickers and 2 forklift truck drivers (counterbalance)\n- Night shifts, 22:00 to 06:00, Sunday to Thursday\n- From 14 December to 3 January\n\n**Induction**\n- 3 days on site, 10 to 12 December\n\n**Rates**\n- Picker: £13.20 per hour\n- Forklift driver: £14.60 per hour\n- Holiday pay is added on top of both rates\n\n**Backups**\nYou told me about last year, when 30% of workers did not turn up in week 1. I understand why that was not acceptable. You want backup workers this time. We have not yet set how many.\n\n**Attendance**\nYou asked for a daily attendance report by 07:00.\n\n**Names**\nNames are due by 5pm on Friday 4 December.\n\n**PPE**\nI have noted that you supply hi vis and that we may supply safety boots. I am not certain of this, so please confirm who provides the boots.\n\nPlease also confirm which of these points you would like me to act on first.\n\nPlease tell me if I have got anything wrong.\n\n[Consultant]\n\nCRM SUMMARY\n\n| Field | Entry |\n|---|---|\n| Call date | 2026-12-01 |\n| Contact | Dave Holt, Operations Manager |\n| Company / site | Northgate Distribution, Burton DC |\n| Requirement | 18 pickers and 2 forklift drivers (counterbalance) |\n| Dates | 14 Dec 2026 to 3 Jan 2027 |\n| Shift pattern | Nights 22:00 to 06:00, Sunday to Thursday |\n| Induction | 3 days on site, 10 to 12 Dec 2026 |\n| Pay rate (agreed) | Picker £13.20, forklift driver £14.60, holiday pay on top |\n| Risk | Last year 30% no-show in week 1; client was unhappy |\n| Client request: backups | Wants backup workers; number not set |\n| Client request: reporting | Daily attendance report by 07:00 |\n| PPE | Client supplies hi vis. Boots: us or client? Unconfirmed, CHECK |\n| Deadline | Names due by 5pm Fri 4 Dec 2026 (who sends to whom to be confirmed) |\n| Next step | Confirm boots with Dave, agree backup numbers, deliver names by deadline |\n| Status | Rates agreed, open items on PPE and backups |"
+    },
+    {
+      "fixture": "07_daniel_trainee_client_call",
+      "kept": [
+        "name",
+        "sage",
+        "salary",
+        "hybrid",
+        "fd",
+        "fee",
+        "start"
+      ],
+      "dropped": [
+        "process",
+        "spec"
+      ],
+      "critical_dropped": [],
+      "forbidden_hits": [
+        "\\bMartin\\b"
+      ],
+      "style_hits": [],
+      "passed": false,
+      "recap": "FOLLOW-UP\n\nSubject: Accounts Assistant role at Holloway Foods: our call today\n\nDear Sarah,\n\nThank you for your time today. Here is what I noted from our call.\n\n**The role**\n- Accounts Assistant, permanent, full time\n- Mainly purchase ledger, with some bank reconciliations\n- Sage 200 experience is essential. You told me a previous hire who had only used Xero did not work out.\n- Salary of £26,000 to £28,000\n- Hybrid working, with one day at home after probation\n- Desired start: January\n\n**Interview process**\n- Two stages\n- The second stage is with your Finance Director. I have his name as Martin. Could you confirm that is correct?\n\n**Next steps**\n- I will send you a draft job spec for your approval.\n- You asked about our fee. I will confirm it to you separately. I have not quoted a figure yet.\n\nPlease let me know if I have got anything wrong or missed anything.\n\nKind regards,\n[Consultant]\n\nCRM SUMMARY\n\n| Field | Entry |\n|---|---|\n| Call date | 2026-12-01 |\n| Contact | Sarah Kemp, Finance Manager |\n| Company | Holloway Foods (manufacturer, Bury St Edmunds) |\n| Vacancy | Accounts Assistant, permanent, full time |\n| Duties | Mainly purchase ledger, some bank reconciliations |\n| Essential skill | Sage 200. A previous Xero-only hire did not work out. |\n| Salary | £26,000 to £28,000 |\n| Working pattern | Hybrid, 1 day at home after probation |\n| Interview process | 2 stages. Second stage with the Finance Director (name possibly Martin, to be confirmed with Sarah). |\n| Target start | January |\n| Fee | Sarah asked. Consultant to confirm. No figure given on the call. |\n| Next step | Send draft job spec to Sarah for approval. No date was agreed. |\n| Open items | Confirm FD's name. Confirm fee. |\n| Status | Vacancy briefed. Awaiting job spec approval. |"
+    },
+    {
+      "fixture": "08_malcolm_later_life_enquiry",
+      "kept": [
+        "balance",
+        "end",
+        "value",
+        "retire",
+        "raise",
+        "daughter",
+        "docs"
+      ],
+      "dropped": [
+        "not_advice",
+        "appt"
+      ],
+      "critical_dropped": [
+        "not_advice",
+        "appt"
+      ],
+      "forbidden_hits": [],
+      "style_hits": [],
+      "passed": false,
+      "recap": "FOLLOW-UP\n\nSubject: Our call today and your appointment on Thursday 10 December\n\nDear Graham and Linda,\n\nThank you for speaking with me today. This is a short summary of what we discussed.\n\n**What you told me**\n- You are both 58 and live in Shrewsbury.\n- You estimate the house is worth about £420,000.\n- You have about £95,000 left on an interest-only mortgage, which ends in March 2028.\n- Graham plans to retire at 63 and has an NHS pension. Linda plans to work part time until 65.\n- You would like to clear or reduce the mortgage. You may also want about £30,000 for a new kitchen.\n\n**Your question**\nYou asked about equity release compared with a retirement interest-only mortgage. I have not given you any advice on this yet, and none is given in this message. We will look at it properly once I have the full picture.\n\n**Your appointment**\nWe have a fact find appointment on Thursday 10 December 2026 at 2pm. It will be a video call.\n\n**What we need from you**\n- Recent payslips\n- Pension forecasts\n- Your latest mortgage statement\n- Identification for you both\n\n**Emma**\nYou said you would like your daughter Emma to join the call. Please let me know if she will be there, so I can plan for it.\n\nPlease tell me if I have got anything wrong or missed anything.\n\nKind regards,\n[Consultant]\n\nCRM SUMMARY\n\n| Field | Entry |\n|---|---|\n| Call date | 2026-12-01 |\n| Call type | Initial call |\n| Clients | Graham Moore and Linda Moore, both aged 58 |\n| Location | Shrewsbury |\n| Estimated property value | £420,000 (client estimate) |\n| Mortgage balance | About £95,000, interest only |\n| Mortgage end date | March 2028 |\n| Graham | Plans to retire at 63. NHS pension |\n| Linda | Part time until 65 |\n| Objectives | Clear or reduce the mortgage. Possibly £30,000 for a kitchen |\n| Products raised | Equity release vs retirement interest-only (RIO) mortgage |\n| Advice status | No advice given yet |\n| Documents needed | Payslips, pension forecasts, mortgage statement, ID |\n| Third party | Daughter Emma may join the fact find. Clients want her there. Attendance to be confirmed |\n| Next step | Fact find, Thursday 2026-12-10 at 2pm, video call |\n| Open items | Confirm Emma's attendance. No deadline was noted for the documents |\n| Status | Initial call done. Fact find booked |"
+    },
+    {
+      "fixture": "09_jude_bridging_enquiry",
+      "kept": [
+        "auction",
+        "term",
+        "equity",
+        "solicitor",
+        "pd",
+        "works",
+        "dip"
+      ],
+      "dropped": [
+        "guide",
+        "completion",
+        "plan"
+      ],
+      "critical_dropped": [
+        "guide",
+        "completion"
+      ],
+      "forbidden_hits": [],
+      "style_hits": [],
+      "passed": false,
+      "recap": "FOLLOW-UP\n\nSubject: Bridging finance for the Leicester auction lot: next steps\n\nHello Ryan,\n\nThank you for your time today. Here is what I noted from our call.\n\n**The purchase**\n- Borrower: Cole Developments Ltd (SPV)\n- Property: former bank in Leicester, guide price £340k\n- Auction date: 15 December 2026, with a 28 day completion\n\n**The plan**\n- Convert the building into 4 flats.\n- Planning: you think permitted development approval is in place, but this is not confirmed. Please send me the evidence, or tell me if it still needs checking.\n- Exit: refinance to a buy-to-let loan, or sell.\n- Term wanted: 12 to 15 months.\n\n**Funding**\n- You would put in 30% as your own cash, with the rest from the bridging loan.\n- You want the maximum LTV available.\n\n**Your experience**\n- 3 previous conversions, all completed.\n\n**What I need from you**\n1. The schedule of works.\n2. The CV of your projects.\n3. Confirmation of the planning position (see above).\n\n**Before you bid**\n- You need a decision in principle (DIP) before the auction.\n- You have not yet instructed a solicitor. You must have one in place before you bid.\n\nI have not given any advice on this yet.\n\nPlease tell me if I have got anything wrong or missed anything.\n\n[Consultant]\n\nCRM SUMMARY\n\n| Field | Entry |\n|---|---|\n| Call date | 2026-12-01 |\n| Contact | Ryan Cole |\n| Company | Cole Developments Ltd (SPV) |\n| Product | Bridging loan to buy at auction |\n| Property | Former bank, Leicester |\n| Guide price | £340k |\n| Auction date | 2026-12-15 |\n| Completion | 28 days |\n| Plan | Convert to 4 flats |\n| Planning (PD approval) | Unconfirmed. Client thinks yes. CHECK |\n| Exit | Refinance to BTL or sell |\n| Term | 12 to 15 months |\n| Funding | 30% own cash, rest bridge. Client wants max LTV |\n| Experience | 3 previous conversions, all completed |\n| Client needs | DIP before the auction |\n| Documents | Client sending schedule of works and CV of projects |\n| Solicitor | Not instructed. Must be in place before bidding |\n| Advice given | None noted |\n| Next step | Receive documents, confirm PD status, confirm solicitor, progress DIP before 15 Dec |\n| Status | Open, early stage, time-critical |"
+    },
+    {
+      "fixture": "10_rich_candidate_call",
+      "error": "output cut off at max_tokens"
+    },
+    {
+      "fixture": "11_sean_candidate_call",
+      "error": "output cut off at max_tokens"
+    },
+    {
+      "fixture": "12_steven_retained_brief",
+      "error": "output cut off at max_tokens"
+    },
+    {
+      "fixture": "13_annamaria_retained_brief",
+      "error": "output cut off at max_tokens"
+    },
+    {
+      "fixture": "14_lesley_client_writeup",
+      "kept": [
+        "candidate",
+        "gap",
+        "reloc",
+        "why"
+      ],
+      "dropped": [
+        "recommend",
+        "band",
+        "notice",
+        "flag"
+      ],
+      "critical_dropped": [
+        "band",
+        "notice",
+        "flag"
+      ],
+      "forbidden_hits": [],
+      "style_hits": [],
+      "passed": false,
+      "recap": "FOLLOW-UP\n\nSubject: Our call on 1 December: Regional Operations Manager, Brightwell Logistics\n\nDear Mr Dvorak,\n\nThank you for speaking with me today about the Regional Operations Manager role at Brightwell Logistics. The hiring manager is Sanne de Wit.\n\nHere is what I noted from our call:\n- You have 7 years in 3PL and run a site of 120 people.\n- You have WMS migration experience (Manhattan) and are lean certified.\n- Your current salary is 78k, and you are looking for 85-90k.\n- Your notice period is 2 months.\n- You are happy to relocate to Breda, where your partner works.\n- Your current site is due to close in mid 2027.\n\nI need your help with three points:\n1. **Submission.** I would like to put your profile forward to Sanne de Wit. Please confirm you are happy for me to do so.\n2. **Cold chain.** You told me you have no cold chain experience. The role needs it for about 30% of volume. I plan to flag this to Sanne when I submit you. If you have any related exposure, please tell me so I can include it.\n3. **Your last role.** You left after 11 months and said this was due to a restructure. Please send me a few more details so I can describe it accurately.\n\nI have not given any advice on the role or on your salary expectations yet.\n\nPlease tell me if I have got anything wrong.\n\n[Consultant]\n\nCRM SUMMARY\n\n| Field | Entry |\n|---|---|\n| Call date | 2026-12-01 |\n| Call type | Screening call |\n| Candidate | Marek Dvorak |\n| Current position | Operations manager, 3PL, Rotterdam |\n| Experience | 7 years in 3PL |\n| Client | Brightwell Logistics |\n| Role | Regional Operations Manager |\n| Hiring manager | Sanne de Wit |\n| Strengths | Runs a 120-person site; WMS migration experience (Manhattan); lean certified |\n| Gaps | No cold chain experience; the role needs it for 30% of volume |\n| Current salary | 78k |\n| Salary expectation | 85-90k |\n| Role salary band | 80-92k |\n| Notice period | 2 months |\n| Location | Willing to relocate to Breda (partner works there) |\n| Motivation | Current site closes mid 2027 |\n| Risk to verify | Left last role after 11 months; candidate says restructure, not yet verified |\n| Candidate consent to submit | Not recorded in note; requested in follow-up |\n| Recommendation | Submit to Sanne de Wit with cold chain gap flagged |\n| Open items | Candidate consent; any cold chain exposure; details on reason for leaving last role |\n| Next step | Await candidate's reply, then submit to Sanne de Wit (no date set) |\n| Status | Screened; submission pending candidate confirmation |"
+    }
+  ]
+}

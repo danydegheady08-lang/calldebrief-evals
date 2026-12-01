@@ -1,0 +1,90 @@
+{
+  "id": "06_chris_temp_order",
+  "title": "Warehouse peak temp order",
+  "kind": "temp_order",
+  "call_date": "2026-12-01",
+  "facts": [
+    {
+      "id": "headcount",
+      "text": "18 pickers",
+      "patterns": [
+        "18 pickers"
+      ],
+      "critical": true
+    },
+    {
+      "id": "flt",
+      "text": "Two counterbalance FLT drivers",
+      "patterns": [
+        "2 (counterbalance )?(FLT|forklift)"
+      ],
+      "critical": true
+    },
+    {
+      "id": "dates",
+      "text": "14 December to 3 January",
+      "patterns": [
+        "14 December to 3 January"
+      ],
+      "critical": true
+    },
+    {
+      "id": "shift",
+      "text": "22:00 to 06:00",
+      "patterns": [
+        "22:00 to 06:00"
+      ],
+      "critical": true
+    },
+    {
+      "id": "induction",
+      "text": "Induction 10 to 12 December",
+      "patterns": [
+        "10 to 12 December"
+      ],
+      "critical": true
+    },
+    {
+      "id": "picker_rate",
+      "text": "Picker rate 13.20",
+      "patterns": [
+        "13\\.20"
+      ],
+      "critical": true
+    },
+    {
+      "id": "flt_rate",
+      "text": "FLT rate 14.60",
+      "patterns": [
+        "14\\.60"
+      ],
+      "critical": true
+    },
+    {
+      "id": "report",
+      "text": "Daily attendance report by 07:00",
+      "patterns": [
+        "07:00"
+      ],
+      "critical": true
+    },
+    {
+      "id": "boots",
+      "text": "Boots question left open, not assumed",
+      "patterns": [
+        "boots"
+      ],
+      "critical": false
+    },
+    {
+      "id": "names",
+      "text": "Names by Friday 4 December 17:00",
+      "patterns": [
+        "(5 ?pm|17:00)[^.]{0,30}Friday 4 December",
+        "Friday 4 December[^.]{0,30}(5 ?pm|17:00)"
+      ],
+      "critical": true
+    }
+  ],
+  "forbid": []
+}
