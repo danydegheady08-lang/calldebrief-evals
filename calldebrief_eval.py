@@ -42,6 +42,7 @@ class Fixture:
     facts: list[dict[str, Any]]
     forbid: list[Any] = field(default_factory=list)  # str, or {"pattern", "unless", "window"}
     task: str = ""  # optional extra instruction when the output is not the default follow-up
+    addressee: str = ""  # optional regex for the name the greeting must use, e.g. "Lotte"
 
 
 @dataclass
@@ -52,6 +53,8 @@ class Score:
     critical_dropped: list[str] = field(default_factory=list)
     forbidden_hits: list[str] = field(default_factory=list)
     style_hits: list[str] = field(default_factory=list)
+    unstated_currency: list[str] = field(default_factory=list)
+    wrong_addressee: str = ""
 
     @property
     def total(self) -> int:
@@ -59,8 +62,10 @@ class Score:
 
     @property
     def passed(self) -> bool:
-        """Every critical fact kept and nothing forbidden stated. Non-critical drops are allowed."""
-        return not self.critical_dropped and not self.forbidden_hits
+        """Every critical fact kept, nothing forbidden stated, no currency the note never gave,
+        and the message addressed to the right person. Non-critical drops are allowed."""
+        return (not self.critical_dropped and not self.forbidden_hits
+                and not self.unstated_currency and not self.wrong_addressee)
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -70,6 +75,8 @@ class Score:
             "critical_dropped": self.critical_dropped,
             "forbidden_hits": self.forbidden_hits,
             "style_hits": self.style_hits,
+            "unstated_currency": self.unstated_currency,
+            "wrong_addressee": self.wrong_addressee,
             "passed": self.passed,
         }
 
@@ -86,6 +93,7 @@ def load_fixture(folder: Path) -> Fixture:
         facts=meta["facts"],
         forbid=meta.get("forbid", []),
         task=meta.get("task", ""),
+        addressee=meta.get("addressee", ""),
     )
 
 
@@ -138,6 +146,10 @@ def validate_fixture(fx: Fixture) -> list[str]:
             problems.append(f"reference states a forbidden thing: {ref.forbidden_hits}")
         if ref.style_hits:
             problems.append(f"reference breaks the style rules: {ref.style_hits}")
+        if ref.unstated_currency:
+            problems.append(f"reference uses a currency the note never gave: {ref.unstated_currency}")
+        if ref.wrong_addressee:
+            problems.append(f"reference greeting does not match addressee: {ref.wrong_addressee!r}")
     return problems
 
 
@@ -160,7 +172,7 @@ def normalise(text: str) -> str:
     1.5 million, thousands separators go, number words up to twenty become digits, ISO dates and
     dates with a year become 'D Month', and hyphens between words, digits and ranges become spaces
     or 'to'. Facts are written against this normalised text. Currency is therefore NOT checked
-    here: a currency the note never gave is a separate check (planned, see README).
+    here: a currency the note never gave is checked separately on the raw text (see currencies()).
     """
     t = text.replace("’", "'")
     t = re.sub(r"[£€$]", "", t)
@@ -176,6 +188,37 @@ def normalise(text: str) -> str:
     t = re.sub(r"(?<=[A-Za-z0-9])-(?=[A-Za-z0-9])", " ", t)
     t = re.sub(r"\b(%s)\b" % "|".join(NUMBER_WORDS), lambda m: NUMBER_WORDS[m.group(1).lower()], t, flags=re.I)
     return re.sub(r"[ \t]+", " ", t)
+
+
+CURRENCY_MARKERS = {
+    "GBP": r"£|\bGBP\b|\bpounds?\b|\bsterling\b",
+    "EUR": r"€|\bEUR\b|\beuros?\b",
+    "USD": r"\$|\bUSD\b|\bdollars?\b",
+}
+
+
+def currencies(text: str) -> set[str]:
+    """Currencies a text names, as ISO codes."""
+    return {code for code, pat in CURRENCY_MARKERS.items() if re.search(pat, text, re.IGNORECASE)}
+
+
+GREETING = re.compile(r"^\s*(?:hi|hello|hey|dear|good (?:morning|afternoon|evening))\b[ \t]*([^\n,!:]*)", re.IGNORECASE | re.MULTILINE)
+
+
+def greeting_name(text: str) -> str | None:
+    """The words after the first greeting ('Hi Lotte,' gives 'Lotte'), or None if there is no greeting."""
+    m = GREETING.search(text)
+    return m.group(1).strip() if m else None
+
+
+def check_addressee(fx: Fixture, recap: str) -> str:
+    """Empty string if fine, else what the greeting said instead. Fixtures without an addressee skip this."""
+    if not fx.addressee:
+        return ""
+    name = greeting_name(recap)
+    if name is None:
+        return "(no greeting)"
+    return "" if re.search(fx.addressee, name, re.IGNORECASE) else name
 
 
 def _forbid_parts(rule: Any) -> tuple[str, str | None, int]:
@@ -212,6 +255,8 @@ def score_recap(fx: Fixture, recap: str) -> Score:
             s.forbidden_hits.append(_forbid_parts(rule)[0])
     if EM_DASH in recap:
         s.style_hits.append("em dash")
+    s.unstated_currency = sorted(currencies(recap) - currencies(fx.note))
+    s.wrong_addressee = check_addressee(fx, recap)
     return s
 
 

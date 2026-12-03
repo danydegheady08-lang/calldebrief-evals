@@ -3,6 +3,7 @@
   "title": "Candidate intake call (recruitment)",
   "kind": "candidate_intake",
   "call_date": "2026-12-01",
+  "addressee": "\\bLotte\\b",
   "facts": [
     {
       "id": "name",

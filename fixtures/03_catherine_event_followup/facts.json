@@ -3,6 +3,7 @@
   "title": "Owner-manager met at an event",
   "kind": "event_followup",
   "call_date": "2026-12-01",
+  "addressee": "\\bGareth\\b",
   "facts": [
     {
       "id": "name",

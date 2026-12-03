@@ -3,6 +3,7 @@
   "title": "Founder planning a funding round",
   "kind": "funding_round",
   "call_date": "2026-12-01",
+  "addressee": "\\bTom\\b",
   "facts": [
     {
       "id": "name",

@@ -3,6 +3,7 @@
   "title": "Bridging loan enquiry (auction)",
   "kind": "bridging_enquiry",
   "call_date": "2026-12-01",
+  "addressee": "\\bRyan\\b",
   "facts": [
     {
       "id": "auction",

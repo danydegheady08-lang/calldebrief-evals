@@ -56,10 +56,17 @@ The key is read from the environment only. Exit code is 0 if every fixture passe
 
 **Scorer v2** normalises formats before matching (4k, 150-170k, 1.5m, number words, dates with a year, ISO dates, hyphens), and the max output is 4,000 tokens. Re-scoring the 10 saved recaps from run 1 with scorer v2 gives 9 of 10 passing and 90 of 93 facts kept. The scorer was changed after I saw those outputs, so treat that number as a repair of the instrument, not a clean result. A clean number needs fixtures written after the scorer is frozen. Run 2, with all 14 fixtures and the fixed scorer, is not in yet.
 
+**Scorer v3 (3 Dec 2026)** adds two checks that work on the raw recap, offline:
+
+- **Unstated currency.** Any currency in the recap (symbol, code or word: £, EUR, dollars) that the note never names fails the fixture. Run 1 showed why: a bare "150-170k" in a note became pounds.
+- **Wrong addressee.** Fixtures can name who the message is for. The first greeting must use that name, so a follow-up written to the candidate instead of the client fails.
+
+Re-scoring the same 10 saved recaps from run 1 with v3 changes nothing: still 9 of 10, and neither new check fires. The checks are proved by tests that break the reference recaps on purpose (75 tests in total).
+
 ## Limits
 
-- Regex scoring checks that a fact is present, not that the sentence around it is right. A recap can contain "4000" in the wrong context and still pass, and it does not check who the message is addressed to. A stricter judge is the next step.
-- Currency is stripped before matching, so a currency the note never gave is not caught yet.
+- Regex scoring checks that a fact is present, not that the sentence around it is right. A recap can contain "4000" in the wrong context and still pass. A stricter judge is the next step.
+- The addressee check reads the first greeting line only. A message that greets the right person and then writes to someone else would still pass.
 - 14 fixtures is small. One run each. The model is not deterministic, so differences of one fact are noise.
 - Fixtures were written by one person, who also wrote the facts. A held-out set written afterwards would be a fairer test.
 - Dates assume the call date given in each fixture.

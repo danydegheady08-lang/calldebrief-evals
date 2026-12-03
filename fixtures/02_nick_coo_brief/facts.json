@@ -3,6 +3,7 @@
   "title": "Retained brief, first COO",
   "kind": "coo_brief",
   "call_date": "2026-12-01",
+  "addressee": "\\bAmira\\b",
   "facts": [
     {
       "id": "name",

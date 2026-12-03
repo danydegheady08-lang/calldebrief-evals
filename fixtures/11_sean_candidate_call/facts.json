@@ -3,6 +3,7 @@
   "title": "Candidate call (data centre)",
   "kind": "candidate_call",
   "call_date": "2026-12-01",
+  "addressee": "\\bTomasz\\b",
   "facts": [
     {
       "id": "name",

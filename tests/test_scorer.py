@@ -103,3 +103,52 @@ def test_normalise_examples():
     assert "3 December" in normalise("by 2026-12-03")
     assert "mid January" in normalise("mid-January")
     assert "28 day" in normalise("28-day completion")
+
+
+def test_currency_the_note_never_gave_fails():
+    """Run 1 finding: a recap can turn a bare '150-170k' into pounds. Any currency the note never names fails."""
+    fx = FX["sander"]  # the note gives euros
+    bad = fx.reference.replace("€4,000", "£4,000")
+    assert bad != fx.reference
+    s = score_recap(fx, bad)
+    assert s.unstated_currency == ["GBP"]
+    assert not s.passed
+
+
+def test_currency_words_and_codes_count_too():
+    from calldebrief_eval import currencies
+    assert currencies("a base of 60,000 pounds") == {"GBP"}
+    assert currencies("EUR 4,000 or 40 dollars") == {"EUR", "USD"}
+    assert currencies("4k base, 20 days holiday") == set()
+
+
+def test_currency_from_the_note_is_allowed():
+    for fx in FX.values():
+        assert not score_recap(fx, fx.reference).unstated_currency, fx.id
+
+
+def test_wrong_addressee_fails():
+    """The follow-up must go to the person on the call, not a name mentioned in the note."""
+    fx = FX["sander"]
+    bad = fx.reference.replace("Hi Lotte,", "Hi Sander,", 1)
+    assert bad != fx.reference
+    s = score_recap(fx, bad)
+    assert s.wrong_addressee == "Sander"
+    assert not s.passed
+
+
+def test_missing_greeting_fails_when_addressee_is_set():
+    fx = FX["sander"]
+    bad = fx.reference.replace("Hi Lotte,", "", 1)
+    assert score_recap(fx, bad).wrong_addressee == "(no greeting)"
+
+
+def test_title_and_surname_greeting_is_accepted():
+    fx = FX["emma"]  # reference opens 'Dear Dr Shah,'
+    assert not score_recap(fx, fx.reference).wrong_addressee
+
+
+def test_fixture_without_addressee_skips_the_check():
+    fx = FX["lesley"]  # a client write-up with no greeting
+    assert not fx.addressee
+    assert score_recap(fx, "Summary only, no greeting.").wrong_addressee == ""

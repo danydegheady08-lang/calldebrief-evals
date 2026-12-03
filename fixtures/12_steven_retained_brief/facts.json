@@ -3,6 +3,7 @@
   "title": "Retained brief, first CRO",
   "kind": "retained_brief",
   "call_date": "2026-12-01",
+  "addressee": "\\bDana\\b",
   "facts": [
     {
       "id": "name",

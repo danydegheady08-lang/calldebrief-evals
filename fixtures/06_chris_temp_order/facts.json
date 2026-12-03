@@ -3,6 +3,7 @@
   "title": "Warehouse peak temp order",
   "kind": "temp_order",
   "call_date": "2026-12-01",
+  "addressee": "\\bDave\\b",
   "facts": [
     {
       "id": "headcount",

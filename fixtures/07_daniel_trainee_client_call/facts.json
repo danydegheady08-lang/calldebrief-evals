@@ -3,6 +3,7 @@
   "title": "Client call taken by a trainee",
   "kind": "trainee_client_call",
   "call_date": "2026-12-01",
+  "addressee": "\\bSarah\\b",
   "facts": [
     {
       "id": "name",
